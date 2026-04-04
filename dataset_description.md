@@ -120,3 +120,4 @@ Ngoài 5 phiên đo chính, thư mục `data/raw/` còn chứa:
 - **`20260303_afternoon_hand/`**: Dữ liệu đo kích thích bằng tay, gồm 8 thư mục `TH1` → `TH8`
 - **`20260304_5min/`**: Dữ liệu đo 5 phút, gồm 8 thư mục `TH1` → `TH8` (mỗi thư mục chứa ảnh cấu hình và dữ liệu setup)
 - **`raw_0203to0403.rar`**: File nén tổng hợp dữ liệu từ 02/03 đến 04/03
+
